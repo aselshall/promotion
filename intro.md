@@ -1,7 +1,7 @@
 # Data and code for my promotion portfolio
 
-**Ahmed S. Elshall, Ph.D.**
-Department of Bioengineering, Civil Engineering, and Environmental Engineering, U.A. Whitaker College of Engineering, and The Water School, Florida Gulf Coast University (FGCU)
+**Ahmed S. Elshall, Ph.D.**\
+Department of Bioengineering, Civil Engineering, and Environmental Engineering, U.A. Whitaker College of Engineering, and The Water School, Florida Gulf Coast University (FGCU)\
 [aelshall@fgcu.edu](mailto:aelshall@fgcu.edu) | [aselshall.github.io](https://aselshall.github.io)
 
 These notebooks contain the data and the code behind the figures in my portfolio for promotion to Associate Professor (2026–2027). Anyone can use them to check how a number was calculated or to run the calculation again.
