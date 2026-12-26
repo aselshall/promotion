@@ -1,0 +1,23 @@
+title: Promotion portfolio
+author: Ahmed S. Elshall
+copyright: "2026"
+exclude_patterns: [_build, README.md]
+execute:
+  execute_notebooks: force
+  timeout: 300
+  allow_errors: false
+  stderr_output: remove
+repository:
+  url: https://github.com/aselshall/promotion
+  branch: main
+html:
+  use_repository_button: true
+  use_issues_button: false
+  home_page_in_navbar: true
+launch_buttons:
+  notebook_interface: classic
+  colab_url: https://colab.research.google.com
+sphinx:
+  config:
+    html_show_copyright: true
+    nb_execution_raise_on_error: true

@@ -1,0 +1,23 @@
+format: jb-book
+root: intro
+parts:
+  - caption: Overview
+    chapters:
+      - file: data
+      - file: performance-indicators
+      - file: program-timeline
+  - caption: Teaching
+    chapters:
+      - file: spoi-benchmark
+      - file: spoi-by-semester
+      - file: spoi-by-question
+      - file: spoi-by-course
+      - file: spoi-comment-themes
+      - file: learning-outcomes
+      - file: ai-comments
+  - caption: Research
+    chapters:
+      - file: citations
+  - caption: Service
+    chapters:
+      - file: service-record
