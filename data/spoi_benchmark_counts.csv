@@ -1,0 +1,529 @@
+semester,department,department_name,question,strongly_agree,agree,neutral,disagree,strongly_disagree,not_applicable
+Fall 2022,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",9,271,120,30,10,19,0
+Fall 2022,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",10,230,120,35,11,22,0
+Fall 2022,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",11,243,111,52,19,25,0
+Fall 2022,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",12,238,113,38,17,12,1
+Fall 2022,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",13,223,134,32,13,12,0
+Fall 2022,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",14a,209,117,37,23,32,0
+Fall 2022,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",14b,206,125,36,24,27,0
+Fall 2022,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",14c,233,109,43,13,19,0
+Fall 2022,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",14d,200,108,70,8,17,15
+Fall 2022,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",14e,144,101,95,30,23,24
+Fall 2022,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",15,226,138,28,11,16,0
+Fall 2022,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",16,225,129,37,9,19,0
+Fall 2022,EES,Ecology & Environmental Studies,9,229,92,40,6,5,1
+Fall 2022,EES,Ecology & Environmental Studies,10,219,111,23,7,4,1
+Fall 2022,EES,Ecology & Environmental Studies,11,235,93,32,10,3,1
+Fall 2022,EES,Ecology & Environmental Studies,12,226,101,30,3,2,1
+Fall 2022,EES,Ecology & Environmental Studies,13,200,121,33,5,3,1
+Fall 2022,EES,Ecology & Environmental Studies,14a,199,111,38,10,4,1
+Fall 2022,EES,Ecology & Environmental Studies,14b,204,99,44,10,4,1
+Fall 2022,EES,Ecology & Environmental Studies,14c,236,86,27,5,2,3
+Fall 2022,EES,Ecology & Environmental Studies,14d,197,87,57,4,1,14
+Fall 2022,EES,Ecology & Environmental Studies,14e,136,93,79,22,3,28
+Fall 2022,EES,Ecology & Environmental Studies,15,230,102,22,5,3,1
+Fall 2022,EES,Ecology & Environmental Studies,16,226,101,27,5,3,1
+Fall 2022,ENG,Engineering (General),9,0,1,0,0,0,0
+Fall 2022,ENG,Engineering (General),10,0,0,1,0,0,0
+Fall 2022,ENG,Engineering (General),11,0,1,0,0,0,0
+Fall 2022,ENG,Engineering (General),12,0,1,0,0,0,0
+Fall 2022,ENG,Engineering (General),13,0,1,0,0,0,0
+Fall 2022,ENG,Engineering (General),14a,0,0,0,1,0,0
+Fall 2022,ENG,Engineering (General),14b,0,0,1,0,0,0
+Fall 2022,ENG,Engineering (General),14c,1,0,0,0,0,0
+Fall 2022,ENG,Engineering (General),14d,1,0,0,0,0,0
+Fall 2022,ENG,Engineering (General),14e,0,1,0,0,0,0
+Fall 2022,ENG,Engineering (General),15,1,0,0,0,0,0
+Fall 2022,ENG,Engineering (General),16,1,0,0,0,0,0
+Fall 2022,FGCU,All FGCU departments,9,9284,4472,1632,617,577,73
+Fall 2022,FGCU,All FGCU departments,10,8831,4593,1419,484,507,41
+Fall 2022,FGCU,All FGCU departments,11,9256,4306,1862,637,558,49
+Fall 2022,FGCU,All FGCU departments,12,9183,4105,1627,457,401,86
+Fall 2022,FGCU,All FGCU departments,13,8380,5021,1539,448,349,58
+Fall 2022,FGCU,All FGCU departments,14a,8764,4545,1382,626,539,25
+Fall 2022,FGCU,All FGCU departments,14b,8606,4261,1568,760,576,29
+Fall 2022,FGCU,All FGCU departments,14c,9184,3813,1620,526,534,102
+Fall 2022,FGCU,All FGCU departments,14d,8210,3797,2484,383,394,547
+Fall 2022,FGCU,All FGCU departments,14e,6536,4200,2942,878,596,583
+Fall 2022,FGCU,All FGCU departments,15,8976,4833,1158,438,390,26
+Fall 2022,FGCU,All FGCU departments,16,9008,4409,1379,495,493,20
+Fall 2022,MES,Marine & Earth Sciences,9,197,97,30,16,4,1
+Fall 2022,MES,Marine & Earth Sciences,10,202,97,20,10,15,1
+Fall 2022,MES,Marine & Earth Sciences,11,192,94,33,10,16,1
+Fall 2022,MES,Marine & Earth Sciences,12,200,88,34,16,7,1
+Fall 2022,MES,Marine & Earth Sciences,13,179,113,34,16,2,1
+Fall 2022,MES,Marine & Earth Sciences,14a,178,106,30,14,16,1
+Fall 2022,MES,Marine & Earth Sciences,14b,181,97,29,19,18,1
+Fall 2022,MES,Marine & Earth Sciences,14c,191,94,27,14,13,3
+Fall 2022,MES,Marine & Earth Sciences,14d,160,86,59,11,6,21
+Fall 2022,MES,Marine & Earth Sciences,14e,98,89,81,24,21,28
+Fall 2022,MES,Marine & Earth Sciences,15,198,106,15,15,10,1
+Fall 2022,MES,Marine & Earth Sciences,16,190,107,19,12,14,2
+Fall 2022,SFTE,Software Engineering,9,165,96,25,4,3,0
+Fall 2022,SFTE,Software Engineering,10,152,106,30,4,4,0
+Fall 2022,SFTE,Software Engineering,11,146,106,28,10,6,0
+Fall 2022,SFTE,Software Engineering,12,154,105,28,4,4,0
+Fall 2022,SFTE,Software Engineering,13,161,104,13,11,5,0
+Fall 2022,SFTE,Software Engineering,14a,135,105,40,12,5,0
+Fall 2022,SFTE,Software Engineering,14b,140,96,41,13,6,0
+Fall 2022,SFTE,Software Engineering,14c,178,78,29,4,4,1
+Fall 2022,SFTE,Software Engineering,14d,166,84,36,3,2,6
+Fall 2022,SFTE,Software Engineering,14e,111,82,59,15,11,14
+Fall 2022,SFTE,Software Engineering,15,166,106,13,7,4,0
+Fall 2022,SFTE,Software Engineering,16,170,98,14,3,9,0
+Spring 2023,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",9,259,134,24,5,4,2
+Spring 2023,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",10,227,135,36,3,13,3
+Spring 2023,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",11,242,108,45,17,12,3
+Spring 2023,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",12,237,119,42,8,6,3
+Spring 2023,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",13,224,140,30,7,15,3
+Spring 2023,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",14a,199,146,40,17,15,3
+Spring 2023,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",14b,192,143,50,8,19,3
+Spring 2023,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",14c,238,130,26,9,12,2
+Spring 2023,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",14d,213,113,55,14,11,12
+Spring 2023,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",14e,138,107,83,37,22,24
+Spring 2023,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",15,237,140,20,11,10,2
+Spring 2023,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",16,234,129,29,11,11,2
+Spring 2023,EES,Ecology & Environmental Studies,9,1,0,0,0,0,0
+Spring 2023,EES,Ecology & Environmental Studies,10,1,0,0,0,0,0
+Spring 2023,EES,Ecology & Environmental Studies,11,1,0,0,0,0,0
+Spring 2023,EES,Ecology & Environmental Studies,12,1,0,0,0,0,0
+Spring 2023,EES,Ecology & Environmental Studies,13,1,0,0,0,0,0
+Spring 2023,EES,Ecology & Environmental Studies,14a,1,0,0,0,0,0
+Spring 2023,EES,Ecology & Environmental Studies,14b,1,0,0,0,0,0
+Spring 2023,EES,Ecology & Environmental Studies,14c,1,0,0,0,0,0
+Spring 2023,EES,Ecology & Environmental Studies,14d,1,0,0,0,0,0
+Spring 2023,EES,Ecology & Environmental Studies,14e,1,0,0,0,0,0
+Spring 2023,EES,Ecology & Environmental Studies,15,1,0,0,0,0,0
+Spring 2023,EES,Ecology & Environmental Studies,16,1,0,0,0,0,0
+Spring 2023,EVNS,Ecology & Environmental Studies (earlier name),9,141,57,22,8,11,0
+Spring 2023,EVNS,Ecology & Environmental Studies (earlier name),10,146,58,18,7,9,1
+Spring 2023,EVNS,Ecology & Environmental Studies (earlier name),11,150,52,14,15,8,0
+Spring 2023,EVNS,Ecology & Environmental Studies (earlier name),12,149,44,23,9,10,2
+Spring 2023,EVNS,Ecology & Environmental Studies (earlier name),13,136,52,27,13,7,1
+Spring 2023,EVNS,Ecology & Environmental Studies (earlier name),14a,138,63,21,8,9,0
+Spring 2023,EVNS,Ecology & Environmental Studies (earlier name),14b,135,56,24,14,9,0
+Spring 2023,EVNS,Ecology & Environmental Studies (earlier name),14c,157,40,23,7,8,3
+Spring 2023,EVNS,Ecology & Environmental Studies (earlier name),14d,126,46,36,6,9,15
+Spring 2023,EVNS,Ecology & Environmental Studies (earlier name),14e,95,43,53,5,15,23
+Spring 2023,EVNS,Ecology & Environmental Studies (earlier name),15,154,50,19,8,8,0
+Spring 2023,EVNS,Ecology & Environmental Studies (earlier name),16,154,42,18,11,10,0
+Spring 2023,FGCU,All FGCU departments,9,8551,4013,1283,482,527,80
+Spring 2023,FGCU,All FGCU departments,10,8182,4081,1203,429,472,59
+Spring 2023,FGCU,All FGCU departments,11,8423,3850,1517,521,571,61
+Spring 2023,FGCU,All FGCU departments,12,8457,3664,1403,432,387,94
+Spring 2023,FGCU,All FGCU departments,13,7943,4341,1265,413,387,48
+Spring 2023,FGCU,All FGCU departments,14a,8075,4038,1255,518,546,23
+Spring 2023,FGCU,All FGCU departments,14b,7889,3914,1334,628,565,36
+Spring 2023,FGCU,All FGCU departments,14c,8513,3373,1368,483,522,114
+Spring 2023,FGCU,All FGCU departments,14d,7554,3387,2153,346,360,582
+Spring 2023,FGCU,All FGCU departments,14e,6016,3600,2639,834,565,652
+Spring 2023,FGCU,All FGCU departments,15,8342,4229,1034,369,415,28
+Spring 2023,FGCU,All FGCU departments,16,8324,3936,1143,435,512,23
+Spring 2023,MES,Marine & Earth Sciences,9,201,160,49,20,12,3
+Spring 2023,MES,Marine & Earth Sciences,10,209,166,42,17,9,1
+Spring 2023,MES,Marine & Earth Sciences,11,223,150,47,10,14,1
+Spring 2023,MES,Marine & Earth Sciences,12,210,151,50,23,9,1
+Spring 2023,MES,Marine & Earth Sciences,13,198,176,44,11,13,0
+Spring 2023,MES,Marine & Earth Sciences,14a,200,172,44,15,14,0
+Spring 2023,MES,Marine & Earth Sciences,14b,185,169,47,22,16,1
+Spring 2023,MES,Marine & Earth Sciences,14c,212,138,51,15,22,4
+Spring 2023,MES,Marine & Earth Sciences,14d,175,130,105,12,11,11
+Spring 2023,MES,Marine & Earth Sciences,14e,120,119,113,27,22,39
+Spring 2023,MES,Marine & Earth Sciences,15,218,171,33,11,10,1
+Spring 2023,MES,Marine & Earth Sciences,16,215,154,52,12,11,1
+Spring 2023,SFTE,Software Engineering,9,130,77,27,9,7,0
+Spring 2023,SFTE,Software Engineering,10,122,74,38,8,8,0
+Spring 2023,SFTE,Software Engineering,11,103,91,35,12,10,1
+Spring 2023,SFTE,Software Engineering,12,117,71,43,12,7,1
+Spring 2023,SFTE,Software Engineering,13,124,85,26,6,8,0
+Spring 2023,SFTE,Software Engineering,14a,94,84,43,14,16,0
+Spring 2023,SFTE,Software Engineering,14b,92,82,48,16,11,0
+Spring 2023,SFTE,Software Engineering,14c,113,86,34,11,5,0
+Spring 2023,SFTE,Software Engineering,14d,113,83,40,2,6,7
+Spring 2023,SFTE,Software Engineering,14e,79,67,69,8,5,19
+Spring 2023,SFTE,Software Engineering,15,129,85,22,5,9,1
+Spring 2023,SFTE,Software Engineering,16,124,83,24,7,11,0
+Fall 2023,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",9,237,140,50,17,10,0
+Fall 2023,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",10,212,128,60,19,21,0
+Fall 2023,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",11,211,132,60,21,29,1
+Fall 2023,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",12,214,129,54,21,20,1
+Fall 2023,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",13,197,154,56,14,16,1
+Fall 2023,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",14a,185,136,67,39,14,0
+Fall 2023,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",14b,185,126,66,30,29,0
+Fall 2023,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",14c,209,136,49,17,23,1
+Fall 2023,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",14d,181,138,92,10,8,8
+Fall 2023,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",14e,132,111,115,30,25,17
+Fall 2023,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",15,203,144,57,21,15,0
+Fall 2023,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",16,204,140,51,21,20,1
+Fall 2023,EES,Ecology & Environmental Studies,9,270,173,55,9,8,2
+Fall 2023,EES,Ecology & Environmental Studies,10,271,153,52,10,10,0
+Fall 2023,EES,Ecology & Environmental Studies,11,280,151,56,19,12,1
+Fall 2023,EES,Ecology & Environmental Studies,12,273,152,57,10,5,2
+Fall 2023,EES,Ecology & Environmental Studies,13,238,181,55,11,10,1
+Fall 2023,EES,Ecology & Environmental Studies,14a,250,168,52,16,15,0
+Fall 2023,EES,Ecology & Environmental Studies,14b,252,157,60,15,12,2
+Fall 2023,EES,Ecology & Environmental Studies,14c,280,139,56,15,6,2
+Fall 2023,EES,Ecology & Environmental Studies,14d,225,141,99,7,5,16
+Fall 2023,EES,Ecology & Environmental Studies,14e,169,151,114,22,12,25
+Fall 2023,EES,Ecology & Environmental Studies,15,261,184,34,10,10,0
+Fall 2023,EES,Ecology & Environmental Studies,16,275,156,43,14,10,0
+Fall 2023,FGCU,All FGCU departments,9,10384,5385,1923,712,593,72
+Fall 2023,FGCU,All FGCU departments,10,10015,5452,1666,648,558,50
+Fall 2023,FGCU,All FGCU departments,11,10326,5105,2134,769,656,70
+Fall 2023,FGCU,All FGCU departments,12,10241,5046,1993,555,442,110
+Fall 2023,FGCU,All FGCU departments,13,9393,6073,1829,546,443,58
+Fall 2023,FGCU,All FGCU departments,14a,9933,5361,1706,773,623,34
+Fall 2023,FGCU,All FGCU departments,14b,9665,5210,1798,882,709,38
+Fall 2023,FGCU,All FGCU departments,14c,10230,4656,2070,613,612,149
+Fall 2023,FGCU,All FGCU departments,14d,9003,4686,3106,434,429,657
+Fall 2023,FGCU,All FGCU departments,14e,7262,4913,3635,1059,720,676
+Fall 2023,FGCU,All FGCU departments,15,10202,5711,1430,498,493,27
+Fall 2023,FGCU,All FGCU departments,16,10169,5383,1578,576,566,29
+Fall 2023,MES,Marine & Earth Sciences,9,236,169,49,20,7,0
+Fall 2023,MES,Marine & Earth Sciences,10,216,198,40,17,6,1
+Fall 2023,MES,Marine & Earth Sciences,11,234,154,61,17,13,0
+Fall 2023,MES,Marine & Earth Sciences,12,225,158,64,17,11,1
+Fall 2023,MES,Marine & Earth Sciences,13,203,203,51,10,5,1
+Fall 2023,MES,Marine & Earth Sciences,14a,202,171,61,25,17,2
+Fall 2023,MES,Marine & Earth Sciences,14b,198,164,65,28,14,1
+Fall 2023,MES,Marine & Earth Sciences,14c,226,160,63,14,10,0
+Fall 2023,MES,Marine & Earth Sciences,14d,187,145,102,12,7,22
+Fall 2023,MES,Marine & Earth Sciences,14e,150,128,120,25,16,34
+Fall 2023,MES,Marine & Earth Sciences,15,224,199,38,10,4,1
+Fall 2023,MES,Marine & Earth Sciences,16,220,178,50,19,5,1
+Fall 2023,SFTE,Software Engineering,9,229,141,58,19,8,0
+Fall 2023,SFTE,Software Engineering,10,207,156,59,18,15,0
+Fall 2023,SFTE,Software Engineering,11,196,140,72,34,13,1
+Fall 2023,SFTE,Software Engineering,12,200,135,87,25,8,0
+Fall 2023,SFTE,Software Engineering,13,208,161,64,17,8,0
+Fall 2023,SFTE,Software Engineering,14a,164,180,70,29,16,0
+Fall 2023,SFTE,Software Engineering,14b,153,168,65,44,23,0
+Fall 2023,SFTE,Software Engineering,14c,190,146,80,25,14,2
+Fall 2023,SFTE,Software Engineering,14d,176,140,92,16,7,28
+Fall 2023,SFTE,Software Engineering,14e,135,116,115,47,18,26
+Fall 2023,SFTE,Software Engineering,15,218,159,53,17,11,0
+Fall 2023,SFTE,Software Engineering,16,224,149,56,19,11,0
+Spring 2024,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",9,296,119,32,18,16,0
+Spring 2024,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",10,254,118,37,15,22,1
+Spring 2024,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",11,264,114,58,20,23,0
+Spring 2024,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",12,252,111,56,12,17,0
+Spring 2024,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",13,250,129,41,16,11,2
+Spring 2024,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",14a,205,133,51,24,36,0
+Spring 2024,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",14b,222,133,40,25,24,1
+Spring 2024,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",14c,265,105,42,19,17,0
+Spring 2024,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",14d,221,98,90,19,14,4
+Spring 2024,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",14e,147,108,104,39,35,16
+Spring 2024,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",15,264,123,36,11,13,1
+Spring 2024,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",16,260,121,30,19,15,0
+Spring 2024,EES,Ecology & Environmental Studies,9,256,110,31,9,14,0
+Spring 2024,EES,Ecology & Environmental Studies,10,247,115,33,11,15,0
+Spring 2024,EES,Ecology & Environmental Studies,11,258,103,31,10,18,0
+Spring 2024,EES,Ecology & Environmental Studies,12,257,104,41,8,9,1
+Spring 2024,EES,Ecology & Environmental Studies,13,228,126,41,10,13,0
+Spring 2024,EES,Ecology & Environmental Studies,14a,203,147,39,16,18,0
+Spring 2024,EES,Ecology & Environmental Studies,14b,228,120,44,15,15,0
+Spring 2024,EES,Ecology & Environmental Studies,14c,265,91,37,13,14,1
+Spring 2024,EES,Ecology & Environmental Studies,14d,215,108,58,10,12,18
+Spring 2024,EES,Ecology & Environmental Studies,14e,152,96,100,20,14,40
+Spring 2024,EES,Ecology & Environmental Studies,15,246,127,26,10,14,1
+Spring 2024,EES,Ecology & Environmental Studies,16,258,108,28,8,20,0
+Spring 2024,FGCU,All FGCU departments,9,9757,4618,1536,545,549,79
+Spring 2024,FGCU,All FGCU departments,10,9293,4621,1453,518,551,54
+Spring 2024,FGCU,All FGCU departments,11,9618,4386,1819,582,646,36
+Spring 2024,FGCU,All FGCU departments,12,9575,4231,1687,457,445,97
+Spring 2024,FGCU,All FGCU departments,13,8915,5108,1460,466,433,56
+Spring 2024,FGCU,All FGCU departments,14a,9164,4587,1465,666,610,23
+Spring 2024,FGCU,All FGCU departments,14b,9049,4438,1573,721,607,37
+Spring 2024,FGCU,All FGCU departments,14c,9626,3918,1692,512,531,126
+Spring 2024,FGCU,All FGCU departments,14d,8609,3908,2538,369,366,638
+Spring 2024,FGCU,All FGCU departments,14e,6790,4142,3215,923,663,648
+Spring 2024,FGCU,All FGCU departments,15,9449,4916,1204,426,458,26
+Spring 2024,FGCU,All FGCU departments,16,9483,4514,1334,495,566,22
+Spring 2024,MES,Marine & Earth Sciences,9,238,164,68,26,14,0
+Spring 2024,MES,Marine & Earth Sciences,10,239,166,65,26,10,0
+Spring 2024,MES,Marine & Earth Sciences,11,250,150,69,26,13,0
+Spring 2024,MES,Marine & Earth Sciences,12,242,165,67,23,9,0
+Spring 2024,MES,Marine & Earth Sciences,13,236,183,58,22,6,1
+Spring 2024,MES,Marine & Earth Sciences,14a,215,178,73,30,11,1
+Spring 2024,MES,Marine & Earth Sciences,14b,215,172,74,33,10,2
+Spring 2024,MES,Marine & Earth Sciences,14c,235,154,74,29,9,3
+Spring 2024,MES,Marine & Earth Sciences,14d,206,130,120,19,8,24
+Spring 2024,MES,Marine & Earth Sciences,14e,153,134,122,44,12,40
+Spring 2024,MES,Marine & Earth Sciences,15,255,172,50,22,6,2
+Spring 2024,MES,Marine & Earth Sciences,16,252,158,64,20,8,3
+Spring 2024,SFTE,Software Engineering,9,266,166,51,17,8,0
+Spring 2024,SFTE,Software Engineering,10,240,165,63,30,8,2
+Spring 2024,SFTE,Software Engineering,11,237,146,82,23,21,0
+Spring 2024,SFTE,Software Engineering,12,237,167,75,19,10,1
+Spring 2024,SFTE,Software Engineering,13,242,180,53,16,13,0
+Spring 2024,SFTE,Software Engineering,14a,197,176,73,41,18,1
+Spring 2024,SFTE,Software Engineering,14b,193,170,82,37,19,1
+Spring 2024,SFTE,Software Engineering,14c,258,151,70,15,10,1
+Spring 2024,SFTE,Software Engineering,14d,223,149,95,13,3,21
+Spring 2024,SFTE,Software Engineering,14e,151,139,121,31,21,39
+Spring 2024,SFTE,Software Engineering,15,233,200,51,10,9,2
+Spring 2024,SFTE,Software Engineering,16,243,185,47,18,11,1
+Fall 2024,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",9,259,91,21,6,14,3
+Fall 2024,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",10,228,114,25,9,12,1
+Fall 2024,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",11,217,103,47,12,14,3
+Fall 2024,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",12,236,100,34,8,12,2
+Fall 2024,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",13,219,115,31,11,8,2
+Fall 2024,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",14a,216,109,31,19,16,0
+Fall 2024,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",14b,218,104,37,17,15,1
+Fall 2024,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",14c,237,100,29,8,12,1
+Fall 2024,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",14d,191,98,71,11,12,7
+Fall 2024,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",14e,147,74,109,25,20,13
+Fall 2024,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",15,234,115,26,7,9,1
+Fall 2024,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",16,235,98,25,18,14,0
+Fall 2024,EES,Ecology & Environmental Studies,9,280,118,35,7,10,1
+Fall 2024,EES,Ecology & Environmental Studies,10,272,122,35,7,11,1
+Fall 2024,EES,Ecology & Environmental Studies,11,287,108,37,11,10,0
+Fall 2024,EES,Ecology & Environmental Studies,12,288,109,24,11,15,1
+Fall 2024,EES,Ecology & Environmental Studies,13,252,137,36,9,6,2
+Fall 2024,EES,Ecology & Environmental Studies,14a,244,130,41,16,14,0
+Fall 2024,EES,Ecology & Environmental Studies,14b,252,122,37,17,13,0
+Fall 2024,EES,Ecology & Environmental Studies,14c,285,102,27,13,14,2
+Fall 2024,EES,Ecology & Environmental Studies,14d,238,94,72,10,6,21
+Fall 2024,EES,Ecology & Environmental Studies,14e,169,111,99,17,12,32
+Fall 2024,EES,Ecology & Environmental Studies,15,266,135,21,14,8,0
+Fall 2024,EES,Ecology & Environmental Studies,16,263,138,20,9,13,1
+Fall 2024,FGCU,All FGCU departments,9,10273,4830,1586,544,621,99
+Fall 2024,FGCU,All FGCU departments,10,9918,4911,1414,523,520,41
+Fall 2024,FGCU,All FGCU departments,11,10272,4661,1845,588,584,47
+Fall 2024,FGCU,All FGCU departments,12,10249,4502,1674,434,396,100
+Fall 2024,FGCU,All FGCU departments,13,9434,5384,1551,472,397,55
+Fall 2024,FGCU,All FGCU departments,14a,9745,4874,1481,679,560,33
+Fall 2024,FGCU,All FGCU departments,14b,9614,4758,1575,756,560,37
+Fall 2024,FGCU,All FGCU departments,14c,10210,4247,1677,507,510,104
+Fall 2024,FGCU,All FGCU departments,14d,9116,4170,2649,392,384,583
+Fall 2024,FGCU,All FGCU departments,14e,7180,4401,3314,940,648,755
+Fall 2024,FGCU,All FGCU departments,15,10097,5123,1192,437,455,24
+Fall 2024,FGCU,All FGCU departments,16,10100,4834,1346,470,523,26
+Fall 2024,MES,Marine & Earth Sciences,9,202,102,30,12,15,4
+Fall 2024,MES,Marine & Earth Sciences,10,180,89,25,12,7,0
+Fall 2024,MES,Marine & Earth Sciences,11,205,88,41,20,9,1
+Fall 2024,MES,Marine & Earth Sciences,12,181,89,23,13,6,0
+Fall 2024,MES,Marine & Earth Sciences,13,162,96,33,16,6,0
+Fall 2024,MES,Marine & Earth Sciences,14a,152,97,30,19,17,0
+Fall 2024,MES,Marine & Earth Sciences,14b,149,91,36,23,12,0
+Fall 2024,MES,Marine & Earth Sciences,14c,180,72,39,12,11,0
+Fall 2024,MES,Marine & Earth Sciences,14d,145,78,57,12,7,14
+Fall 2024,MES,Marine & Earth Sciences,14e,105,70,71,27,12,29
+Fall 2024,MES,Marine & Earth Sciences,15,171,97,21,14,9,1
+Fall 2024,MES,Marine & Earth Sciences,16,180,86,21,17,8,0
+Fall 2024,SFTE,Software Engineering,9,197,167,39,11,5,2
+Fall 2024,SFTE,Software Engineering,10,184,176,39,12,10,1
+Fall 2024,SFTE,Software Engineering,11,184,158,48,15,14,1
+Fall 2024,SFTE,Software Engineering,12,197,160,44,12,6,2
+Fall 2024,SFTE,Software Engineering,13,192,173,37,6,10,1
+Fall 2024,SFTE,Software Engineering,14a,171,166,44,26,12,1
+Fall 2024,SFTE,Software Engineering,14b,164,170,51,20,12,1
+Fall 2024,SFTE,Software Engineering,14c,192,156,49,12,7,2
+Fall 2024,SFTE,Software Engineering,14d,168,124,90,5,5,27
+Fall 2024,SFTE,Software Engineering,14e,126,117,112,28,18,16
+Fall 2024,SFTE,Software Engineering,15,195,165,37,10,9,1
+Fall 2024,SFTE,Software Engineering,16,203,163,27,10,11,1
+Spring 2025,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",9,329,108,35,7,10,3
+Spring 2025,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",10,278,126,26,6,8,1
+Spring 2025,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",11,298,121,53,8,13,1
+Spring 2025,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",12,285,102,45,7,6,1
+Spring 2025,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",13,265,132,27,10,5,4
+Spring 2025,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",14a,253,125,36,24,8,1
+Spring 2025,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",14b,240,133,40,16,8,2
+Spring 2025,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",14c,284,111,34,8,5,1
+Spring 2025,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",14d,232,102,74,17,5,10
+Spring 2025,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",14e,126,95,121,44,25,34
+Spring 2025,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",15,276,134,21,1,9,3
+Spring 2025,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",16,278,135,19,4,9,0
+Spring 2025,EES,Ecology & Environmental Studies,9,260,112,23,9,16,4
+Spring 2025,EES,Ecology & Environmental Studies,10,248,108,27,9,6,0
+Spring 2025,EES,Ecology & Environmental Studies,11,266,96,29,11,21,0
+Spring 2025,EES,Ecology & Environmental Studies,12,256,93,34,9,7,2
+Spring 2025,EES,Ecology & Environmental Studies,13,231,118,33,9,5,2
+Spring 2025,EES,Ecology & Environmental Studies,14a,224,110,38,21,7,0
+Spring 2025,EES,Ecology & Environmental Studies,14b,218,116,38,15,8,0
+Spring 2025,EES,Ecology & Environmental Studies,14c,243,95,39,7,5,6
+Spring 2025,EES,Ecology & Environmental Studies,14d,198,113,55,4,7,20
+Spring 2025,EES,Ecology & Environmental Studies,14e,150,110,75,23,13,26
+Spring 2025,EES,Ecology & Environmental Studies,15,255,104,28,7,4,0
+Spring 2025,EES,Ecology & Environmental Studies,16,266,87,35,5,8,0
+Spring 2025,FGCU,All FGCU departments,9,9788,4401,1430,408,506,72
+Spring 2025,FGCU,All FGCU departments,10,9209,4426,1374,395,443,33
+Spring 2025,FGCU,All FGCU departments,11,9648,4153,1769,534,516,30
+Spring 2025,FGCU,All FGCU departments,12,9515,4019,1549,338,392,68
+Spring 2025,FGCU,All FGCU departments,13,8864,4728,1406,393,368,57
+Spring 2025,FGCU,All FGCU departments,14a,9127,4353,1366,575,479,18
+Spring 2025,FGCU,All FGCU departments,14b,8909,4253,1452,669,506,26
+Spring 2025,FGCU,All FGCU departments,14c,9529,3735,1559,437,457,101
+Spring 2025,FGCU,All FGCU departments,14d,8435,3690,2449,335,320,600
+Spring 2025,FGCU,All FGCU departments,14e,6466,3856,3198,958,651,638
+Spring 2025,FGCU,All FGCU departments,15,9360,4635,1142,311,401,24
+Spring 2025,FGCU,All FGCU departments,16,9382,4370,1228,366,472,23
+Spring 2025,MES,Marine & Earth Sciences,9,234,170,48,15,12,3
+Spring 2025,MES,Marine & Earth Sciences,10,230,173,47,9,15,1
+Spring 2025,MES,Marine & Earth Sciences,11,243,150,55,16,17,2
+Spring 2025,MES,Marine & Earth Sciences,12,245,156,48,11,13,2
+Spring 2025,MES,Marine & Earth Sciences,13,237,162,51,16,10,1
+Spring 2025,MES,Marine & Earth Sciences,14a,224,148,66,20,18,1
+Spring 2025,MES,Marine & Earth Sciences,14b,215,158,66,16,18,2
+Spring 2025,MES,Marine & Earth Sciences,14c,250,140,56,15,13,1
+Spring 2025,MES,Marine & Earth Sciences,14d,203,129,97,10,10,24
+Spring 2025,MES,Marine & Earth Sciences,14e,143,107,142,39,18,26
+Spring 2025,MES,Marine & Earth Sciences,15,239,175,35,14,11,1
+Spring 2025,MES,Marine & Earth Sciences,16,243,157,39,18,16,3
+Spring 2025,SFTE,Software Engineering,9,221,132,54,13,11,0
+Spring 2025,SFTE,Software Engineering,10,207,158,39,17,13,0
+Spring 2025,SFTE,Software Engineering,11,204,133,65,16,16,0
+Spring 2025,SFTE,Software Engineering,12,219,135,55,11,11,0
+Spring 2025,SFTE,Software Engineering,13,221,142,44,12,10,1
+Spring 2025,SFTE,Software Engineering,14a,190,154,49,22,18,1
+Spring 2025,SFTE,Software Engineering,14b,198,145,57,16,15,2
+Spring 2025,SFTE,Software Engineering,14c,207,146,51,12,12,0
+Spring 2025,SFTE,Software Engineering,14d,190,106,84,11,5,37
+Spring 2025,SFTE,Software Engineering,14e,125,99,126,25,17,39
+Spring 2025,SFTE,Software Engineering,15,223,148,36,9,15,1
+Spring 2025,SFTE,Software Engineering,16,222,140,40,10,15,2
+Fall 2025,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",9,300,128,45,5,4,0
+Fall 2025,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",10,257,137,35,10,9,0
+Fall 2025,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",11,271,136,52,17,14,0
+Fall 2025,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",12,274,120,42,8,6,0
+Fall 2025,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",13,237,168,28,6,9,0
+Fall 2025,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",14a,239,136,45,12,14,0
+Fall 2025,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",14b,227,133,55,20,10,0
+Fall 2025,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",14c,258,134,40,7,6,0
+Fall 2025,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",14d,228,104,84,15,9,6
+Fall 2025,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",14e,161,96,104,39,23,22
+Fall 2025,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",15,265,139,25,7,12,0
+Fall 2025,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",16,262,134,30,10,12,0
+Fall 2025,EES,Ecology & Environmental Studies,9,278,91,19,8,13,2
+Fall 2025,EES,Ecology & Environmental Studies,10,288,91,18,7,17,0
+Fall 2025,EES,Ecology & Environmental Studies,11,291,82,25,6,21,0
+Fall 2025,EES,Ecology & Environmental Studies,12,310,71,18,7,17,0
+Fall 2025,EES,Ecology & Environmental Studies,13,254,119,29,8,11,0
+Fall 2025,EES,Ecology & Environmental Studies,14a,260,115,21,14,16,0
+Fall 2025,EES,Ecology & Environmental Studies,14b,258,112,23,15,17,0
+Fall 2025,EES,Ecology & Environmental Studies,14c,289,85,25,7,15,0
+Fall 2025,EES,Ecology & Environmental Studies,14d,246,88,55,4,11,18
+Fall 2025,EES,Ecology & Environmental Studies,14e,175,105,78,13,15,34
+Fall 2025,EES,Ecology & Environmental Studies,15,295,97,15,4,14,0
+Fall 2025,EES,Ecology & Environmental Studies,16,299,83,18,7,16,0
+Fall 2025,ENG,Engineering (General),9,1,0,0,0,0,0
+Fall 2025,ENG,Engineering (General),10,0,1,0,0,0,0
+Fall 2025,ENG,Engineering (General),11,0,1,0,0,0,0
+Fall 2025,ENG,Engineering (General),12,0,1,0,0,0,0
+Fall 2025,ENG,Engineering (General),13,0,1,0,0,0,0
+Fall 2025,ENG,Engineering (General),14a,0,1,0,0,0,0
+Fall 2025,ENG,Engineering (General),14b,0,0,1,0,0,0
+Fall 2025,ENG,Engineering (General),14c,0,1,0,0,0,0
+Fall 2025,ENG,Engineering (General),14d,0,1,0,0,0,0
+Fall 2025,ENG,Engineering (General),14e,0,1,0,0,0,0
+Fall 2025,ENG,Engineering (General),15,0,1,0,0,0,0
+Fall 2025,ENG,Engineering (General),16,0,1,0,0,0,0
+Fall 2025,FGCU,All FGCU departments,9,10977,5035,1728,557,554,81
+Fall 2025,FGCU,All FGCU departments,10,10796,5200,1537,518,470,53
+Fall 2025,FGCU,All FGCU departments,11,11208,4847,2076,640,561,51
+Fall 2025,FGCU,All FGCU departments,12,11190,4735,1790,421,367,99
+Fall 2025,FGCU,All FGCU departments,13,10343,5734,1601,412,384,47
+Fall 2025,FGCU,All FGCU departments,14a,10553,5242,1633,687,483,24
+Fall 2025,FGCU,All FGCU departments,14b,10368,5077,1748,789,537,24
+Fall 2025,FGCU,All FGCU departments,14c,11079,4509,1849,506,451,122
+Fall 2025,FGCU,All FGCU departments,14d,9825,4475,2976,362,327,585
+Fall 2025,FGCU,All FGCU departments,14e,7737,4405,3771,1075,662,839
+Fall 2025,FGCU,All FGCU departments,15,10983,5493,1259,408,403,21
+Fall 2025,FGCU,All FGCU departments,16,11043,5118,1390,446,521,14
+Fall 2025,MES,Marine & Earth Sciences,9,283,167,41,16,15,0
+Fall 2025,MES,Marine & Earth Sciences,10,295,188,28,13,5,0
+Fall 2025,MES,Marine & Earth Sciences,11,310,159,40,12,7,0
+Fall 2025,MES,Marine & Earth Sciences,12,332,160,29,7,3,0
+Fall 2025,MES,Marine & Earth Sciences,13,297,188,30,7,6,0
+Fall 2025,MES,Marine & Earth Sciences,14a,265,193,47,15,9,0
+Fall 2025,MES,Marine & Earth Sciences,14b,268,195,42,10,10,0
+Fall 2025,MES,Marine & Earth Sciences,14c,322,152,39,11,4,0
+Fall 2025,MES,Marine & Earth Sciences,14d,267,141,90,5,7,19
+Fall 2025,MES,Marine & Earth Sciences,14e,181,113,145,26,21,35
+Fall 2025,MES,Marine & Earth Sciences,15,314,178,26,7,3,0
+Fall 2025,MES,Marine & Earth Sciences,16,307,170,31,8,5,1
+Fall 2025,SFTE,Software Engineering,9,256,170,43,11,15,1
+Fall 2025,SFTE,Software Engineering,10,252,174,48,14,16,1
+Fall 2025,SFTE,Software Engineering,11,247,148,68,22,19,2
+Fall 2025,SFTE,Software Engineering,12,267,161,51,13,13,2
+Fall 2025,SFTE,Software Engineering,13,262,177,37,14,10,2
+Fall 2025,SFTE,Software Engineering,14a,225,185,55,20,21,3
+Fall 2025,SFTE,Software Engineering,14b,236,170,53,28,18,4
+Fall 2025,SFTE,Software Engineering,14c,274,155,50,13,12,2
+Fall 2025,SFTE,Software Engineering,14d,222,131,95,9,10,35
+Fall 2025,SFTE,Software Engineering,14e,175,110,102,42,23,49
+Fall 2025,SFTE,Software Engineering,15,272,170,40,9,14,0
+Fall 2025,SFTE,Software Engineering,16,275,160,38,18,14,0
+Spring 2026,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",9,304,111,33,10,12,1
+Spring 2026,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",10,273,142,38,8,19,0
+Spring 2026,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",11,287,122,43,11,18,0
+Spring 2026,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",12,280,133,38,13,17,0
+Spring 2026,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",13,269,157,36,8,8,0
+Spring 2026,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",14a,260,145,43,16,17,1
+Spring 2026,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",14b,256,142,40,23,17,1
+Spring 2026,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",14c,288,119,39,13,16,1
+Spring 2026,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",14d,244,115,96,9,5,10
+Spring 2026,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",14e,156,100,127,40,25,33
+Spring 2026,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",15,295,136,29,11,8,0
+Spring 2026,BCEE,"Bioengineering, Civil Engineering, and Environmental Engineering",16,299,140,20,12,12,0
+Spring 2026,EES,Ecology & Environmental Studies,9,252,126,18,7,9,2
+Spring 2026,EES,Ecology & Environmental Studies,10,230,137,32,10,9,1
+Spring 2026,EES,Ecology & Environmental Studies,11,244,120,36,10,12,1
+Spring 2026,EES,Ecology & Environmental Studies,12,256,97,38,14,10,3
+Spring 2026,EES,Ecology & Environmental Studies,13,215,145,43,8,7,0
+Spring 2026,EES,Ecology & Environmental Studies,14a,209,148,33,17,12,0
+Spring 2026,EES,Ecology & Environmental Studies,14b,217,134,43,13,12,0
+Spring 2026,EES,Ecology & Environmental Studies,14c,252,104,31,15,13,2
+Spring 2026,EES,Ecology & Environmental Studies,14d,221,96,66,8,7,17
+Spring 2026,EES,Ecology & Environmental Studies,14e,136,116,106,22,9,26
+Spring 2026,EES,Ecology & Environmental Studies,15,229,155,23,7,5,1
+Spring 2026,EES,Ecology & Environmental Studies,16,231,143,23,9,9,0
+Spring 2026,ENG,Engineering (General),9,2,0,0,0,0,0
+Spring 2026,ENG,Engineering (General),10,2,0,0,0,0,0
+Spring 2026,ENG,Engineering (General),11,2,0,0,0,0,0
+Spring 2026,ENG,Engineering (General),12,2,0,0,0,0,0
+Spring 2026,ENG,Engineering (General),13,2,0,0,0,0,0
+Spring 2026,ENG,Engineering (General),14a,2,0,0,0,0,0
+Spring 2026,ENG,Engineering (General),14b,2,0,0,0,0,0
+Spring 2026,ENG,Engineering (General),14c,2,0,0,0,0,0
+Spring 2026,ENG,Engineering (General),14d,2,0,0,0,0,0
+Spring 2026,ENG,Engineering (General),14e,1,0,0,0,0,1
+Spring 2026,ENG,Engineering (General),15,2,0,0,0,0,0
+Spring 2026,ENG,Engineering (General),16,2,0,0,0,0,0
+Spring 2026,FGCU,All FGCU departments,9,8897,4122,1321,438,425,69
+Spring 2026,FGCU,All FGCU departments,10,8582,4297,1186,408,400,53
+Spring 2026,FGCU,All FGCU departments,11,9059,3986,1591,466,451,54
+Spring 2026,FGCU,All FGCU departments,12,8916,3900,1395,339,328,87
+Spring 2026,FGCU,All FGCU departments,13,8222,4662,1295,336,318,45
+Spring 2026,FGCU,All FGCU departments,14a,8467,4214,1300,534,434,24
+Spring 2026,FGCU,All FGCU departments,14b,8317,4105,1374,585,478,35
+Spring 2026,FGCU,All FGCU departments,14c,8873,3681,1437,384,384,107
+Spring 2026,FGCU,All FGCU departments,14d,7881,3556,2354,294,251,560
+Spring 2026,FGCU,All FGCU departments,14e,6010,3624,3074,823,566,732
+Spring 2026,FGCU,All FGCU departments,15,8738,4414,1041,348,344,24
+Spring 2026,FGCU,All FGCU departments,16,8792,4209,1097,374,406,17
+Spring 2026,MES,Marine & Earth Sciences,9,304,190,47,14,9,1
+Spring 2026,MES,Marine & Earth Sciences,10,304,184,50,17,6,0
+Spring 2026,MES,Marine & Earth Sciences,11,318,163,56,24,15,1
+Spring 2026,MES,Marine & Earth Sciences,12,319,173,49,13,11,0
+Spring 2026,MES,Marine & Earth Sciences,13,276,214,51,9,12,0
+Spring 2026,MES,Marine & Earth Sciences,14a,263,189,72,25,17,0
+Spring 2026,MES,Marine & Earth Sciences,14b,267,181,69,26,18,0
+Spring 2026,MES,Marine & Earth Sciences,14c,324,154,58,17,14,0
+Spring 2026,MES,Marine & Earth Sciences,14d,247,146,126,18,6,22
+Spring 2026,MES,Marine & Earth Sciences,14e,167,121,160,33,26,52
+Spring 2026,MES,Marine & Earth Sciences,15,308,194,39,13,12,0
+Spring 2026,MES,Marine & Earth Sciences,16,310,171,57,8,16,0
+Spring 2026,SFTE,Software Engineering,9,225,173,48,8,7,2
+Spring 2026,SFTE,Software Engineering,10,209,179,37,20,9,3
+Spring 2026,SFTE,Software Engineering,11,213,157,57,18,15,4
+Spring 2026,SFTE,Software Engineering,12,208,163,62,17,5,2
+Spring 2026,SFTE,Software Engineering,13,205,187,34,20,4,2
+Spring 2026,SFTE,Software Engineering,14a,211,169,44,17,14,3
+Spring 2026,SFTE,Software Engineering,14b,195,165,57,19,18,3
+Spring 2026,SFTE,Software Engineering,14c,227,147,56,10,13,3
+Spring 2026,SFTE,Software Engineering,14d,199,133,80,5,11,27
+Spring 2026,SFTE,Software Engineering,14e,144,108,123,19,12,46
+Spring 2026,SFTE,Software Engineering,15,227,171,36,11,7,2
+Spring 2026,SFTE,Software Engineering,16,236,154,46,11,7,2

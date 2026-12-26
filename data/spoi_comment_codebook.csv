@@ -1,0 +1,14 @@
+code,theme,includes
+P1,(+) Clear explanations,"Explains clearly, thoroughly or at a good pace; knowledgeable, easy-to-follow delivery."
+P2,(+) Instructor support and feedback,"Available and responsive; office hours, one-on-one or progress meetings; feedback; care, patience; acts on student input."
+P3,(+) Enthusiasm and engagement,"Passion, energy or enthusiasm; engaging or interactive class; encourages participation."
+P4,(+) Well-organized course materials,"Course well organized; slides, videos, notebooks, handouts, study guides, rubrics, modules, templates or solutions named as useful."
+P5,(+) Hands-on practice and real-world examples,"In-class exercises, worked examples, demonstrations, homework practice, reviews, real data, field trips or real-world applications."
+P6,(+) Projects and research skills,"Projects, proposals, reports, posters or presentations; research, writing, critical-thinking or independent-learning skills."
+P7,"(+) Value for career, research and study","Useful for a job, career, thesis, research or further study; relevance of the subject."
+N1,"(−) Unclear explanation, pace or delivery",Confusing or unclear explanation; too fast or too slow; assumes prior knowledge; would take the course with another instructor.
+N2,(−) Low engagement or lecture-heavy class,"Boring, lecture-only or read-from-slides class; little interaction; uncomfortable climate for questions."
+N3,(−) Heavy workload or difficult tasks,"Assignments, homework, projects or exams hard, long, time-consuming or demanding."
+N4,(−) Unclear expectations or assessment,Vague instructions or deliverables; grading without explanation; class content misaligned with homework or exam; unclear criteria.
+N5,(−) Course materials not useful,"Textbook, zyBooks, discussion boards, participation questions, readings, Canvas folders or long videos named as not useful or troublesome."
+N6,(−) Limited relevance or learning value,Learned little; not relevant to the student's interests or degree; course not worth the time.
