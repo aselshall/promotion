@@ -1,0 +1,247 @@
+activity_id,task_id,semester,academic_year,activity_type,category,level,wce_criterion,hours,counted,university_committee,thesis_committee,external_task
+1,1,Fall 2022,2022–2023,Academic survey,Academic service,Academic Community,Service to the profession,0.5,True,False,False,False
+2,2,Fall 2022,2022–2023,Academic survey,Academic service,Academic Community,Service to the profession,0.5,True,False,False,False
+3,3,Fall 2022,2022–2023,Academic survey,Academic service,Academic Community,Service to the profession,0.5,True,False,False,False
+4,4,Fall 2022,2022–2023,Academic survey,Academic service,College,Stewardship of FGCU and WCE,0.5,True,False,False,False
+5,5,Fall 2022,2022–2023,Professional membership,Academic service,Academic Community,Service to the profession,0.5,False,False,False,False
+6,6,Fall 2022,2022–2023,Professional membership,Academic service,Academic Community,Service to the profession,0.0,False,False,False,False
+7,7,Fall 2022,2022–2023,Committee / governance,Committee,University,Stewardship of FGCU and WCE,0.0,True,True,False,False
+8,8,Fall 2022,2022–2023,Committee / governance,Committee,University,Stewardship of FGCU and WCE,5.0,True,True,False,False
+9,9,Fall 2022,2022–2023,Editorial service,Editorial/review service,Academic Community,Service to the profession,6.0,True,False,False,True
+10,10,Fall 2022,2022–2023,Peer review,Editorial/review service,Academic Community,Service to the profession,8.0,True,False,False,True
+11,11,Fall 2022,2022–2023,Peer review,Editorial/review service,Academic Community,Service to the profession,8.0,True,False,False,True
+12,12,Fall 2022,2022–2023,Peer review,Editorial/review service,Academic Community,Service to the profession,8.0,True,False,False,True
+13,13,Fall 2022,2022–2023,Editorial service,Editorial/review service,Academic Community,Service to the profession,1.0,True,False,False,True
+14,14,Fall 2022,2022–2023,Proposal review,Editorial/review service,Academic Community,Service to the profession,12.0,True,False,False,True
+15,15,Fall 2022,2022–2023,Editorial service,Editorial/review service,Academic Community,Service to the profession,1.0,True,False,False,True
+16,16,Fall 2022,2022–2023,Institutional engagement,Institutional engagement,College,Stewardship of FGCU and WCE,10.0,True,False,False,False
+17,17,Fall 2022,2022–2023,Institutional engagement,Institutional engagement,Department,Stewardship of FGCU and WCE,6.0,True,False,False,False
+18,18,Fall 2022,2022–2023,Faculty development / institutional engagement,Professional development,University,Professional development,10.0,True,False,False,False
+19,19,Fall 2022,2022–2023,Professional development / workshop,Professional development,Academic Community,Professional development,4.0,True,False,False,False
+20,20,Fall 2022,2022–2023,Professional development / workshop,Professional development,Academic Community,Professional development,4.0,True,False,False,False
+21,21,Fall 2022,2022–2023,Student mentoring / advising,Student service,College,Learning enrichment,1.0,True,False,False,False
+22,22,Fall 2022,2022–2023,Recommendation / student support,Student service,Academic Community,Learning enrichment,0.5,True,False,False,False
+23,23,Fall 2022,2022–2023,Recommendation / professional support,Student service,Academic Community,Service to the profession,0.5,True,False,False,False
+5,5,Spring 2023,2022–2023,Professional membership,Academic service,Academic Community,Service to the profession,0.5,False,False,False,False
+6,6,Spring 2023,2022–2023,Professional membership,Academic service,Academic Community,Service to the profession,0.0,False,False,False,False
+7,7,Spring 2023,2022–2023,Committee / governance,Committee,University,Stewardship of FGCU and WCE,0.0,True,True,False,False
+8,8,Spring 2023,2022–2023,Committee / governance,Committee,University,Stewardship of FGCU and WCE,5.0,True,True,False,False
+9,9,Spring 2023,2022–2023,Editorial service,Editorial/review service,Academic Community,Service to the profession,6.0,True,False,False,True
+24,24,Spring 2023,2022–2023,Peer review,Editorial/review service,Academic Community,Service to the profession,8.0,True,False,False,True
+25,25,Spring 2023,2022–2023,Peer review,Editorial/review service,Academic Community,Service to the profession,8.0,True,False,False,True
+26,26,Spring 2023,2022–2023,Peer review,Editorial/review service,Academic Community,Service to the profession,8.0,True,False,False,True
+27,27,Spring 2023,2022–2023,Peer review,Editorial/review service,Academic Community,Service to the profession,8.0,True,False,False,True
+13,13,Spring 2023,2022–2023,Editorial service,Editorial/review service,Academic Community,Service to the profession,1.0,True,False,False,True
+28,28,Spring 2023,2022–2023,Proposal review,Editorial/review service,Academic Community,Service to the profession,12.0,True,False,False,True
+15,15,Spring 2023,2022–2023,Editorial service,Editorial/review service,Academic Community,Service to the profession,1.0,True,False,False,True
+16,16,Spring 2023,2022–2023,Institutional engagement,Institutional engagement,College,Stewardship of FGCU and WCE,10.0,True,False,False,False
+17,17,Spring 2023,2022–2023,Institutional engagement,Institutional engagement,Department,Stewardship of FGCU and WCE,6.0,True,False,False,False
+18,18,Spring 2023,2022–2023,Faculty development / institutional engagement,Professional development,University,Professional development,10.0,True,False,False,False
+29,29,Spring 2023,2022–2023,Professional development / workshop,Professional development,Academic Community,Professional development,16.0,True,False,False,False
+30,30,Spring 2023,2022–2023,Proposal review / workshop,Professional development,Academic Community,Professional development,8.0,True,False,False,False
+31,31,Spring 2023,2022–2023,Professional engagement,Professional development,Academic Community,Professional development,1.5,True,False,False,False
+21,21,Spring 2023,2022–2023,Student mentoring / advising,Student service,College,Learning enrichment,1.0,True,False,False,False
+22,22,Spring 2023,2022–2023,Recommendation / student support,Student service,Academic Community,Learning enrichment,0.5,True,False,False,False
+23,23,Spring 2023,2022–2023,Recommendation / professional support,Student service,Academic Community,Service to the profession,0.5,True,False,False,False
+32,32,Fall 2023,2023–2024,Conference session leadership,Academic service,Academic Community,Service to the profession,6.0,True,False,False,True
+33,33,Fall 2023,2023–2024,Professional membership,Academic service,Academic Community,Service to the profession,0.5,False,False,False,False
+34,34,Fall 2023,2023–2024,Professional membership,Academic service,Academic Community,Service to the profession,0.0,False,False,False,False
+35,35,Fall 2023,2023–2024,Committee / governance,Committee,University,Stewardship of FGCU and WCE,5.0,True,True,False,False
+36,36,Fall 2023,2023–2024,Committee / governance,Committee,University,Stewardship of FGCU and WCE,5.0,True,True,False,False
+37,37,Fall 2023,2023–2024,Editorial service,Editorial/review service,Academic Community,Service to the profession,6.0,True,False,False,True
+38,38,Fall 2023,2023–2024,Peer review,Editorial/review service,Academic Community,Service to the profession,8.0,True,False,False,True
+39,39,Fall 2023,2023–2024,Peer review,Editorial/review service,Academic Community,Service to the profession,8.0,True,False,False,True
+40,40,Fall 2023,2023–2024,Peer review,Editorial/review service,Academic Community,Service to the profession,8.0,True,False,False,True
+41,41,Fall 2023,2023–2024,Editorial service,Editorial/review service,Academic Community,Service to the profession,1.0,True,False,False,True
+42,42,Fall 2023,2023–2024,Editorial service,Editorial/review service,Academic Community,Service to the profession,0.5,True,False,False,True
+43,43,Fall 2023,2023–2024,Institutional engagement,Institutional engagement,College,Stewardship of FGCU and WCE,10.0,True,False,False,False
+44,44,Fall 2023,2023–2024,Institutional engagement,Institutional engagement,Department,Stewardship of FGCU and WCE,6.0,True,False,False,False
+45,45,Fall 2023,2023–2024,Professional development / workshop,Professional development,Academic Community,Professional development,4.0,True,False,False,False
+46,46,Fall 2023,2023–2024,Professional development / workshop,Professional development,Academic Community,Professional development,4.0,True,False,False,False
+47,47,Fall 2023,2023–2024,Professional development / workshop,Professional development,Academic Community,Professional development,4.0,True,False,False,False
+48,48,Fall 2023,2023–2024,Student research evaluation / mentoring,Student service,Academic Community,Service to the profession,4.0,True,False,False,True
+49,49,Fall 2023,2023–2024,Recommendation / student support,Student service,University,Learning enrichment,0.5,True,False,False,False
+50,50,Fall 2023,2023–2024,Recommendation / professional support,Student service,Academic Community,Service to the profession,0.5,True,False,False,False
+51,51,Fall 2023,2023–2024,Committee / student mentoring,Student service,College,Learning enrichment,4.0,True,False,True,False
+33,33,Spring 2024,2023–2024,Professional membership,Academic service,Academic Community,Service to the profession,0.5,False,False,False,False
+34,34,Spring 2024,2023–2024,Professional membership,Academic service,Academic Community,Service to the profession,0.0,False,False,False,False
+35,35,Spring 2024,2023–2024,Committee / governance,Committee,University,Stewardship of FGCU and WCE,5.0,True,True,False,False
+52,52,Spring 2024,2023–2024,Search committee,Committee,Department,Stewardship of FGCU and WCE,15.0,True,True,False,False
+36,36,Spring 2024,2023–2024,Committee / governance,Committee,University,Stewardship of FGCU and WCE,5.0,True,True,False,False
+37,37,Spring 2024,2023–2024,Editorial service,Editorial/review service,Academic Community,Service to the profession,6.0,True,False,False,True
+53,53,Spring 2024,2023–2024,Peer review,Editorial/review service,Academic Community,Service to the profession,8.0,True,False,False,True
+41,41,Spring 2024,2023–2024,Editorial service,Editorial/review service,Academic Community,Service to the profession,1.0,True,False,False,True
+42,42,Spring 2024,2023–2024,Editorial service,Editorial/review service,Academic Community,Service to the profession,0.5,True,False,False,True
+43,43,Spring 2024,2023–2024,Institutional engagement,Institutional engagement,College,Stewardship of FGCU and WCE,10.0,True,False,False,False
+44,44,Spring 2024,2023–2024,Institutional engagement,Institutional engagement,Department,Stewardship of FGCU and WCE,6.0,True,False,False,False
+54,54,Spring 2024,2023–2024,Student research evaluation,Student service,University,Learning enrichment,4.0,True,False,False,False
+49,49,Spring 2024,2023–2024,Recommendation / student support,Student service,University,Learning enrichment,0.5,True,False,False,False
+50,50,Spring 2024,2023–2024,Recommendation / professional support,Student service,Academic Community,Service to the profession,0.5,True,False,False,False
+51,51,Spring 2024,2023–2024,Committee / student mentoring,Student service,College,Learning enrichment,4.0,True,False,True,False
+55,55,Fall 2024,2024–2025,Event organization,Academic service,College,Interdisciplinary service,3.0,True,False,False,False
+56,56,Fall 2024,2024–2025,Event organization,Academic service,College,Interdisciplinary service,2.0,True,False,False,False
+57,57,Fall 2024,2024–2025,Academic survey,Academic service,Academic Community,Service to the profession,1.5,True,False,False,False
+58,58,Fall 2024,2024–2025,Professional membership,Academic service,Academic Community,Service to the profession,0.5,False,False,False,False
+59,59,Fall 2024,2024–2025,Professional membership,Academic service,Academic Community,Service to the profession,0.0,False,False,False,False
+60,60,Fall 2024,2024–2025,Search committee,Committee,Department,Stewardship of FGCU and WCE,20.0,True,True,False,False
+61,61,Fall 2024,2024–2025,Search committee,Committee,Department,Stewardship of FGCU and WCE,20.0,True,True,False,False
+62,62,Fall 2024,2024–2025,Search committee,Committee,Department,Stewardship of FGCU and WCE,15.0,True,True,False,False
+63,63,Fall 2024,2024–2025,Committee / governance,Committee,University,Stewardship of FGCU and WCE,10.0,True,True,False,False
+64,64,Fall 2024,2024–2025,Committee / governance,Committee,University,Stewardship of FGCU and WCE,4.0,True,True,False,False
+65,65,Fall 2024,2024–2025,Peer review,Editorial/review service,Academic Community,Service to the profession,1.0,True,False,False,True
+66,66,Fall 2024,2024–2025,Peer review,Editorial/review service,Academic Community,Service to the profession,16.0,True,False,False,True
+67,67,Fall 2024,2024–2025,Professional recognition,Editorial/review service,Academic Community,Service to the profession,0.5,False,False,False,False
+68,68,Fall 2024,2024–2025,Editorial service,Editorial/review service,Academic Community,Service to the profession,1.0,True,False,False,True
+69,69,Fall 2024,2024–2025,Peer review,Editorial/review service,Academic Community,Service to the profession,15.0,True,False,False,True
+70,70,Fall 2024,2024–2025,Institutional engagement,Institutional engagement,College,Stewardship of FGCU and WCE,12.0,True,False,False,False
+71,71,Fall 2024,2024–2025,Institutional engagement,Institutional engagement,Department,Stewardship of FGCU and WCE,6.0,True,False,False,False
+72,72,Fall 2024,2024–2025,Invited presentation / outreach,Invited presentation,College,Interdisciplinary service,6.0,True,False,False,False
+73,73,Fall 2024,2024–2025,Faculty development / institutional engagement,Professional development,University,Professional development,12.0,True,False,False,False
+74,74,Fall 2024,2024–2025,Student mentoring / service learning,Student service,College,Learning enrichment,5.0,True,False,False,False
+75,75,Fall 2024,2024–2025,Student/postdoc mentoring,Student service,Academic Community,Learning enrichment,5.0,True,False,False,False
+76,76,Fall 2024,2024–2025,Committee / student mentoring,Student service,College,Learning enrichment,6.0,True,False,True,False
+77,77,Fall 2024,2024–2025,Recommendation / professional support,Student service,Academic Community,Learning enrichment,1.0,True,False,False,False
+78,78,Spring 2025,2024–2025,Professional membership,Academic service,Academic Community,Service to the profession,0.5,False,False,False,False
+57,57,Spring 2025,2024–2025,Academic survey,Academic service,Academic Community,Service to the profession,1.5,True,False,False,False
+58,58,Spring 2025,2024–2025,Professional membership,Academic service,Academic Community,Service to the profession,0.5,False,False,False,False
+79,79,Spring 2025,2024–2025,Professional membership,Academic service,Academic Community,Service to the profession,0.5,False,False,False,False
+59,59,Spring 2025,2024–2025,Professional membership,Academic service,Academic Community,Service to the profession,0.0,False,False,False,False
+63,63,Spring 2025,2024–2025,Committee / governance,Committee,University,Stewardship of FGCU and WCE,1.0,True,True,False,False
+64,64,Spring 2025,2024–2025,Committee / governance,Committee,University,Stewardship of FGCU and WCE,4.0,True,True,False,False
+80,80,Spring 2025,2024–2025,Community outreach / presentation,Community outreach,Community,Service to the community,8.0,True,False,False,True
+81,81,Spring 2025,2024–2025,Community outreach / presentation,Community outreach,Community,Service to the community,8.0,True,False,False,True
+82,82,Spring 2025,2024–2025,Editorial service,Editorial/review service,Academic Community,Service to the profession,0.5,True,False,False,True
+83,83,Spring 2025,2024–2025,Editorial service,Editorial/review service,Academic Community,Service to the profession,0.5,True,False,False,True
+84,84,Spring 2025,2024–2025,Editorial decision,Editorial/review service,Academic Community,Service to the profession,4.0,True,False,False,True
+85,85,Spring 2025,2024–2025,Professional recognition / membership,Editorial/review service,Academic Community,Service to the profession,0.5,False,False,False,False
+86,86,Spring 2025,2024–2025,Peer review,Editorial/review service,Academic Community,Service to the profession,4.0,True,False,False,True
+87,87,Spring 2025,2024–2025,Peer review,Editorial/review service,Academic Community,Service to the profession,4.0,True,False,False,True
+65,65,Spring 2025,2024–2025,Peer review,Editorial/review service,Academic Community,Service to the profession,1.0,True,False,False,True
+66,66,Spring 2025,2024–2025,Peer review,Editorial/review service,Academic Community,Service to the profession,16.0,True,False,False,True
+88,88,Spring 2025,2024–2025,Professional recognition,Editorial/review service,Academic Community,Service to the profession,0.5,False,False,False,False
+68,68,Spring 2025,2024–2025,Editorial service,Editorial/review service,Academic Community,Service to the profession,1.0,True,False,False,True
+89,89,Spring 2025,2024–2025,Institutional engagement,Institutional engagement,College,Stewardship of FGCU and WCE,12.0,True,False,False,False
+71,71,Spring 2025,2024–2025,Institutional engagement,Institutional engagement,Department,Stewardship of FGCU and WCE,6.0,True,False,False,False
+90,90,Spring 2025,2024–2025,Invited presentation / panel,Invited presentation,University,Stewardship of FGCU and WCE,1.5,True,False,False,False
+91,91,Spring 2025,2024–2025,Training / faculty development,Professional development,University,Professional development,9.0,True,False,False,False
+92,92,Spring 2025,2024–2025,Student research evaluation,Student service,University,Learning enrichment,4.0,True,False,False,False
+74,74,Spring 2025,2024–2025,Student mentoring / service learning,Student service,College,Learning enrichment,5.0,True,False,False,False
+75,75,Spring 2025,2024–2025,Student/postdoc mentoring,Student service,Academic Community,Learning enrichment,5.0,True,False,False,False
+93,93,Spring 2025,2024–2025,Career/student support,Student service,University,Learning enrichment,4.0,True,False,False,False
+76,76,Spring 2025,2024–2025,Committee / student mentoring,Student service,College,Learning enrichment,6.0,True,False,True,False
+76,94,Spring 2025,2024–2025,Committee / student mentoring,Student service,College,Learning enrichment,6.0,True,False,True,False
+94,95,Spring 2025,2024–2025,Committee / student mentoring,Student service,College,Learning enrichment,6.0,True,False,True,False
+95,96,Fall 2025,2025–2026,Professional membership,Academic service,Academic Community,Service to the profession,0.5,False,False,False,False
+96,97,Fall 2025,2025–2026,Academic survey,Academic service,Academic Community,Service to the profession,1.5,True,False,False,False
+97,98,Fall 2025,2025–2026,External engagement,Academic service,Community,Outreach,2.0,True,False,False,True
+98,99,Fall 2025,2025–2026,Professional membership,Academic service,Academic Community,Service to the profession,0.5,False,False,False,False
+99,100,Fall 2025,2025–2026,Professional membership,Academic service,Academic Community,Service to the profession,0.5,False,False,False,False
+100,101,Fall 2025,2025–2026,Professional membership,Academic service,Academic Community,Service to the profession,0.0,False,False,False,False
+101,102,Fall 2025,2025–2026,Event organization / presentation,Academic service,University,Interdisciplinary service,8.0,True,False,False,False
+102,103,Fall 2025,2025–2026,Faculty cohort / institutional engagement,Committee,College,Stewardship of FGCU and WCE,10.0,True,False,False,False
+103,104,Fall 2025,2025–2026,Committee / curriculum,Committee,College,Interdisciplinary service,2.0,True,True,False,False
+104,105,Fall 2025,2025–2026,Program assessment,Committee,Department,Stewardship of FGCU and WCE,2.0,True,True,False,False
+105,106,Fall 2025,2025–2026,Search committee,Committee,Department,Stewardship of FGCU and WCE,20.0,True,True,False,False
+106,107,Fall 2025,2025–2026,Faculty cohort / institutional engagement,Committee,University,Stewardship of FGCU and WCE,10.0,True,False,False,False
+107,108,Fall 2025,2025–2026,Committee / governance,Committee,University,Stewardship of FGCU and WCE,6.0,True,True,False,False
+108,109,Fall 2025,2025–2026,Committee / governance,Committee,University,Stewardship of FGCU and WCE,8.0,True,True,False,False
+109,110,Fall 2025,2025–2026,Proposal review / institutional service,Editorial/review service,University,Service to the profession,8.0,True,False,False,False
+110,111,Fall 2025,2025–2026,Editorial service,Editorial/review service,Academic Community,Service to the profession,0.5,True,False,False,True
+111,112,Fall 2025,2025–2026,Peer review,Editorial/review service,Academic Community,Service to the profession,4.0,True,False,False,True
+112,113,Fall 2025,2025–2026,Peer review,Editorial/review service,Academic Community,Service to the profession,4.0,True,False,False,True
+113,114,Fall 2025,2025–2026,Proposal review,Editorial/review service,University,Service to the profession,20.0,True,False,False,False
+114,115,Fall 2025,2025–2026,Institutional engagement,Institutional engagement,University,Stewardship of FGCU and WCE,5.0,True,False,False,False
+115,116,Fall 2025,2025–2026,Institutional service,Institutional engagement,University,Stewardship of FGCU and WCE,4.0,True,False,False,False
+116,117,Fall 2025,2025–2026,Institutional engagement,Institutional engagement,Department,Stewardship of FGCU and WCE,6.0,True,False,False,False
+117,118,Fall 2025,2025–2026,Institutional engagement,Institutional engagement,College,Stewardship of FGCU and WCE,12.0,True,False,False,False
+118,119,Fall 2025,2025–2026,Guest lecture / learning enrichment,Invited presentation,College,Learning enrichment,6.0,True,False,False,False
+119,120,Fall 2025,2025–2026,Invited presentation / outreach,Invited presentation,Academic Community,Outreach,5.0,True,False,False,True
+120,121,Fall 2025,2025–2026,Professional presentation / panel,Invited presentation,Academic Community,Outreach,5.0,True,False,False,True
+121,122,Fall 2025,2025–2026,Invited presentation / panel,Invited presentation,University,Outreach,3.0,True,False,False,False
+122,123,Fall 2025,2025–2026,Training / institutional compliance,Professional development,University,Professional development,4.0,True,False,False,False
+123,124,Fall 2025,2025–2026,College outreach / recruitment,Student service,College,Learning enrichment,1.0,True,False,False,False
+124,125,Fall 2025,2025–2026,Student recruitment / outreach,Student service,College,Learning enrichment,4.0,True,False,False,False
+125,126,Fall 2025,2025–2026,Career/student support,Student service,University,Learning enrichment,4.0,True,False,False,False
+126,127,Fall 2025,2025–2026,Student mentoring / service learning,Student service,College,Learning enrichment,5.0,True,False,False,False
+127,128,Fall 2025,2025–2026,Student/postdoc mentoring,Student service,Academic Community,Learning enrichment,5.0,True,False,False,False
+128,129,Fall 2025,2025–2026,Student advising,Student service,College,Learning enrichment,1.0,True,False,False,False
+129,130,Fall 2025,2025–2026,Committee / student mentoring,Student service,College,Learning enrichment,6.0,True,False,True,False
+130,131,Fall 2025,2025–2026,Committee / student mentoring,Student service,College,Learning enrichment,6.0,True,False,True,False
+95,96,Spring 2026,2025–2026,Professional membership,Academic service,Academic Community,Service to the profession,0.5,False,False,False,False
+96,97,Spring 2026,2025–2026,Academic survey,Academic service,Academic Community,Service to the profession,1.5,True,False,False,False
+131,132,Spring 2026,2025–2026,Academic survey,Academic service,Academic Community,Service to the profession,1.5,True,False,False,False
+132,133,Spring 2026,2025–2026,External academic outreach,Academic service,Academic Community,Outreach,1.0,True,False,False,True
+98,99,Spring 2026,2025–2026,Professional membership,Academic service,Academic Community,Service to the profession,0.5,False,False,False,False
+99,100,Spring 2026,2025–2026,Professional membership,Academic service,Academic Community,Service to the profession,0.5,False,False,False,False
+100,101,Spring 2026,2025–2026,Professional membership,Academic service,Academic Community,Service to the profession,0.0,False,False,False,False
+102,103,Spring 2026,2025–2026,Faculty cohort / institutional engagement,Committee,College,Stewardship of FGCU and WCE,10.0,True,False,False,False
+133,134,Spring 2026,2025–2026,Committee / curriculum,Committee,Department,Stewardship of FGCU and WCE,2.0,True,True,False,False
+103,104,Spring 2026,2025–2026,Committee / curriculum,Committee,College,Interdisciplinary service,2.0,True,True,False,False
+105,106,Spring 2026,2025–2026,Search committee,Committee,Department,Stewardship of FGCU and WCE,20.0,True,True,False,False
+107,108,Spring 2026,2025–2026,Committee / governance,Committee,University,Stewardship of FGCU and WCE,2.0,True,True,False,False
+108,109,Spring 2026,2025–2026,Committee / governance,Committee,University,Stewardship of FGCU and WCE,10.0,True,True,False,False
+134,135,Spring 2026,2025–2026,Workshop / webinar instruction,Community outreach,University,Outreach,10.0,True,False,False,False
+135,136,Spring 2026,2025–2026,Workshop instruction,Community outreach,University,Outreach,20.0,True,False,False,False
+110,111,Spring 2026,2025–2026,Editorial service,Editorial/review service,Academic Community,Service to the profession,0.5,True,False,False,True
+136,137,Spring 2026,2025–2026,Editorial decision,Editorial/review service,Academic Community,Service to the profession,4.0,True,False,False,True
+137,138,Spring 2026,2025–2026,Editorial / advisory service,Editorial/review service,Academic Community,Service to the profession,0.5,True,False,False,True
+138,139,Spring 2026,2025–2026,Peer review,Editorial/review service,Academic Community,Service to the profession,4.0,True,False,False,True
+139,140,Spring 2026,2025–2026,Peer review,Editorial/review service,Academic Community,Service to the profession,4.0,True,False,False,True
+140,141,Spring 2026,2025–2026,Peer review,Editorial/review service,Academic Community,Service to the profession,4.0,True,False,False,True
+141,142,Spring 2026,2025–2026,Peer review,Editorial/review service,Academic Community,Service to the profession,4.0,True,False,False,True
+114,115,Spring 2026,2025–2026,Institutional engagement,Institutional engagement,University,Stewardship of FGCU and WCE,5.0,True,False,False,False
+142,143,Spring 2026,2025–2026,Institutional service,Institutional engagement,University,Stewardship of FGCU and WCE,4.0,True,False,False,False
+143,144,Spring 2026,2025–2026,Institutional engagement,Institutional engagement,College,Stewardship of FGCU and WCE,12.0,True,False,False,False
+116,117,Spring 2026,2025–2026,Institutional engagement,Institutional engagement,Department,Stewardship of FGCU and WCE,6.0,True,False,False,False
+144,145,Spring 2026,2025–2026,Institutional engagement,Institutional engagement,College,Stewardship of FGCU and WCE,12.0,True,False,False,False
+145,146,Spring 2026,2025–2026,Guest lecture / learning enrichment,Invited presentation,College,Learning enrichment,6.0,True,False,False,False
+146,147,Spring 2026,2025–2026,Professional presentation / panel,Invited presentation,University,Outreach,3.0,True,False,False,False
+147,148,Spring 2026,2025–2026,Professional presentation / panel,Invited presentation,University,Outreach,4.0,True,False,False,False
+148,149,Spring 2026,2025–2026,Professional development / workshop,Professional development,Academic Community,Professional development,40.0,True,False,False,False
+149,150,Spring 2026,2025–2026,Professional development / workshop,Professional development,University,Professional development,2.0,True,False,False,False
+150,151,Spring 2026,2025–2026,Professional development / workshop,Professional development,University,Professional development,2.0,True,False,False,False
+151,152,Spring 2026,2025–2026,Professional development / workshop,Professional development,University,Professional development,2.0,True,False,False,False
+152,153,Spring 2026,2025–2026,Professional development / workshop,Professional development,University,Professional development,3.0,True,False,False,False
+153,154,Spring 2026,2025–2026,Student recruitment / outreach,Student service,College,Learning enrichment,1.0,True,False,False,False
+154,155,Spring 2026,2025–2026,Student research evaluation / mentoring,Student service,University,Learning enrichment,4.0,True,False,False,False
+155,156,Spring 2026,2025–2026,Student research evaluation / mentoring,Student service,College,Learning enrichment,4.0,True,False,False,False
+126,127,Spring 2026,2025–2026,Student mentoring / service learning,Student service,College,Learning enrichment,5.0,True,False,False,False
+127,128,Spring 2026,2025–2026,Student/postdoc mentoring,Student service,Academic Community,Learning enrichment,5.0,True,False,False,False
+128,129,Spring 2026,2025–2026,Student advising,Student service,College,Learning enrichment,1.0,True,False,False,False
+130,131,Spring 2026,2025–2026,Committee / student mentoring,Student service,College,Learning enrichment,6.0,True,False,True,False
+156,157,Fall 2026,2026–2027,Professional membership,Academic service,Academic Community,Service to the profession,0.5,False,False,False,False
+157,158,Fall 2026,2026–2027,Conference session leadership,Academic service,Academic Community,Service to the profession,6.0,True,False,False,True
+158,159,Fall 2026,2026–2027,Academic survey,Academic service,Academic Community,Service to the profession,1.5,True,False,False,False
+159,160,Fall 2026,2026–2027,Academic survey,Academic service,Academic Community,Service to the profession,0.5,True,False,False,False
+160,161,Fall 2026,2026–2027,Professional membership,Academic service,Academic Community,Service to the profession,0.5,False,False,False,False
+161,162,Fall 2026,2026–2027,Professional membership,Academic service,Academic Community,Service to the profession,0.5,False,False,False,False
+162,163,Fall 2026,2026–2027,Professional membership,Academic service,Academic Community,Service to the profession,0.0,False,False,False,False
+163,164,Fall 2026,2026–2027,Professional / institutional membership,Academic service,University,Service to the profession,0.5,False,False,False,False
+164,165,Fall 2026,2026–2027,External academic service / research participation,Academic service,Academic Community,Service to the profession,1.0,True,False,False,False
+165,166,Fall 2026,2026–2027,Peer teaching evaluation / faculty mentoring,Academic service,Department,Stewardship of FGCU and WCE,3.0,True,False,False,False
+166,167,Fall 2026,2026–2027,Program assessment,Committee,College,Stewardship of FGCU and WCE,3.0,True,True,False,False
+167,168,Fall 2026,2026–2027,Committee / curriculum,Committee,College,Stewardship of FGCU and WCE,15.0,True,True,False,False
+168,169,Fall 2026,2026–2027,Search committee,Committee,Department,Stewardship of FGCU and WCE,10.0,True,True,False,False
+169,170,Fall 2026,2026–2027,Committee / governance,Committee,College,Stewardship of FGCU and WCE,4.0,True,True,False,False
+170,171,Fall 2026,2026–2027,Community outreach / presentation,Community outreach,Community,Service to the community,6.0,True,False,False,True
+171,172,Fall 2026,2026–2027,Editorial decision,Editorial/review service,Academic Community,Service to the profession,3.0,True,False,False,True
+172,173,Fall 2026,2026–2027,Editorial service,Editorial/review service,Academic Community,Service to the profession,0.5,True,False,False,True
+173,174,Fall 2026,2026–2027,Editorial decision,Editorial/review service,Academic Community,Service to the profession,3.0,True,False,False,True
+174,175,Fall 2026,2026–2027,Editorial decision,Editorial/review service,Academic Community,Service to the profession,3.0,True,False,False,True
+175,176,Fall 2026,2026–2027,Editorial decision,Editorial/review service,Academic Community,Service to the profession,3.0,True,False,False,True
+176,177,Fall 2026,2026–2027,Editorial decision,Editorial/review service,Academic Community,Service to the profession,3.0,True,False,False,True
+177,178,Fall 2026,2026–2027,Editorial decision,Editorial/review service,Academic Community,Service to the profession,3.0,True,False,False,True
+178,179,Fall 2026,2026–2027,Editorial / advisory service,Editorial/review service,Academic Community,Service to the profession,0.5,True,False,False,True
+179,180,Fall 2026,2026–2027,Peer review,Editorial/review service,Academic Community,Service to the profession,3.0,True,False,False,True
+180,181,Fall 2026,2026–2027,Professional recognition,Editorial/review service,Academic Community,Service to the profession,1.0,False,False,False,False
+181,182,Fall 2026,2026–2027,Editorial decision,Editorial/review service,Academic Community,Service to the profession,3.0,True,False,False,True
+182,183,Fall 2026,2026–2027,Editorial decision,Editorial/review service,Academic Community,Service to the profession,3.0,True,False,False,True
+183,184,Fall 2026,2026–2027,Institutional engagement,Institutional engagement,University,Stewardship of FGCU and WCE,5.0,True,False,False,False
+184,185,Fall 2026,2026–2027,Institutional engagement,Institutional engagement,College,Stewardship of FGCU and WCE,12.0,True,False,False,False
+185,186,Fall 2026,2026–2027,Institutional engagement,Institutional engagement,Department,Stewardship of FGCU and WCE,6.0,True,False,False,False
+186,187,Fall 2026,2026–2027,Student recruitment / outreach,Student service,College,Learning enrichment,4.0,True,False,False,False
+187,188,Fall 2026,2026–2027,Student/postdoc mentoring,Student service,Academic Community,Learning enrichment,5.0,True,False,False,False
+188,189,Fall 2026,2026–2027,Student research evaluation,Student service,Academic Community,Service to the profession,4.0,True,False,False,True
+189,190,Fall 2026,2026–2027,Student recruitment / outreach,Student service,College,Learning enrichment,4.0,True,False,False,False
+190,191,Fall 2026,2026–2027,Recommendation / professional support,Student service,Academic Community,Service to the profession,1.0,True,False,False,False
+191,192,Fall 2026,2026–2027,Recommendation / professional support,Student service,Academic Community,Service to the profession,2.0,True,False,False,False
